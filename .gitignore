@@ -1,0 +1,11 @@
+target/
+.mvn/
+*.jar
+*.war
+node_modules/
+dist/
+.angular/
+.vscode/
+.idea/
+*.iml
+.DS_Store
